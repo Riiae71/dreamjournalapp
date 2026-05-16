@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#12123a"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🌙 Dream Journal"
+            android:textColor="#c9a0ff"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your personal dream symbolism analyser"
+            android:textColor="#8888bb"
+            android:textSize="13sp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- How to use -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HOW TO USE"
+            android:textColor="#c9a0ff"
+            android:textSize="12sp"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1️⃣  Go to the Dream tab and write about your dream in as much detail as you remember.\n\n2️⃣  Tap ✨ Analyse Dream — the app will detect symbols in your text.\n\n3️⃣  Read the symbolic meanings and reflect on your dream.\n\n4️⃣  Tap 💾 Save to Journal to keep a record of your dreams.\n\n5️⃣  Visit the Journal tab to browse all past dreams."
+            android:textColor="#ddddff"
+            android:textSize="14sp"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Tips -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TIPS"
+            android:textColor="#c9a0ff"
+            android:textSize="12sp"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Write your dream immediately after waking\n• Include as many details as possible\n• Try words like: water, flying, snake, door, fire, mirror\n• Over 40 symbols are in the dictionary"
+            android:textColor="#ddddff"
+            android:textSize="14sp"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Version -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Version 1.0  •  Made with 🌙"
+            android:textColor="#555588"
+            android:textSize="12sp"/>
+
+    </LinearLayout>
+</ScrollView>
